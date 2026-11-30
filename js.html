@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swap Numbers</title>
+</head>
+<body>
+    <h2 id="demo"></h2>
+    <h2 id="demo1"></h2>
+    <script>
+        var a = parseInt(prompt("Enter the first number: "));
+        var b = parseInt(prompt("Enter the second number: "));
+
+        // Swapping without using a third variable
+        a = a + b;
+        b = a - b;
+        a = a - b;
+
+        document.getElementById('demo').innerHTML = `After swapping: a = ${a}, b = ${b}`;
+        document.getElementById('demo1').innerHTML = "Swap successful!";
+    </script>
+</body>
+</html>
